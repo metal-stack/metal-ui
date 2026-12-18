@@ -1,4 +1,4 @@
-import { FilesystemLayout } from "@metal-stack/api/js/metalstack/api/v2/filesystem_pb";
+import { FilesystemLayout } from "@metal-stack/api/metalstack/api/v2/filesystem_pb";
 import FilesystemInfo from "./filesystem-info";
 import { toast } from "sonner";
 import { CopyIcon, FingerprintPattern } from "lucide-react";

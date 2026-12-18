@@ -2,7 +2,7 @@ import {
   MachineProvisioningEvent,
   MachineProvisioningEventState,
   MachineRecentProvisioningEvents,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { timestampDate } from "@bufbuild/protobuf/wkt";
 import { ColumnDef } from "@tanstack/react-table";
 import { DataTable } from "../ui/data-table/data-table";

@@ -1,7 +1,7 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { FilesystemService } from "@metal-stack/api/js/metalstack/api/v2/filesystem_pb";
+import { FilesystemService } from "@metal-stack/api/metalstack/api/v2/filesystem_pb";
 import FilesystemLayoutInfo from "@/components/filesystem/filesystem-layout-info";
 import { useParams } from "react-router";
 

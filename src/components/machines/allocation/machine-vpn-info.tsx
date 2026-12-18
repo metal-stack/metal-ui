@@ -1,5 +1,5 @@
 import { InfoGrid } from "@/components/info-grid/info-grid";
-import { MachineVPN } from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+import { MachineVPN } from "@metal-stack/api/metalstack/api/v2/machine_pb";
 
 interface MachineVPNInfoProps {
   data: MachineVPN;

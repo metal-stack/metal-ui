@@ -1,4 +1,4 @@
-import { Switch } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { Switch } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import { CopyIcon, FingerprintPattern } from "lucide-react";
 import { IdentityCard } from "@/components/identity-card/identity-card";
 import SwitchReplaceModeBadge from "./switch-replace-mode";

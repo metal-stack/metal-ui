@@ -1,7 +1,7 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { ProjectService } from "@metal-stack/api/js/metalstack/api/v2/project_pb";
+import { ProjectService } from "@metal-stack/api/metalstack/api/v2/project_pb";
 import { useParams } from "react-router";
 import ProjectInfo from "@/components/projects/project-info";
 

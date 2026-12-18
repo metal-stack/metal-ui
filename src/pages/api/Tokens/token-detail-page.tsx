@@ -1,7 +1,7 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { TokenService } from "@metal-stack/api/js/metalstack/api/v2/token_pb";
+import { TokenService } from "@metal-stack/api/metalstack/api/v2/token_pb";
 import { useParams } from "react-router";
 import TokenInfo from "@/components/tokens/token-info";
 

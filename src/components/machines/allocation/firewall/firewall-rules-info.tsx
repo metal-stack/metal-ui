@@ -1,4 +1,4 @@
-import { FirewallRules } from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+import { FirewallRules } from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import EgressRulesInfo from "./egress-rules-info";
 import IngressRulesInfo from "./ingress-rule-info";
 import { InfoGrid } from "@/components/info-grid/info-grid";

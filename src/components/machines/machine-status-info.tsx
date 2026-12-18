@@ -3,7 +3,7 @@ import {
   MachineCondition,
   MachineLiveliness,
   MachineStatus,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip";
 import { Badge } from "../ui/badge";
 import { InfoGrid } from "../info-grid/info-grid";

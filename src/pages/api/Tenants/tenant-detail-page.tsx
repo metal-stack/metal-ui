@@ -1,4 +1,4 @@
-import { TenantService } from "@metal-stack/api/js/metalstack/api/v2/tenant_pb";
+import { TenantService } from "@metal-stack/api/metalstack/api/v2/tenant_pb";
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";

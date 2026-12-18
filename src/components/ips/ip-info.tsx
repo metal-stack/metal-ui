@@ -1,4 +1,4 @@
-import { IP, IPType } from "@metal-stack/api/js/metalstack/api/v2/ip_pb";
+import { IP, IPType } from "@metal-stack/api/metalstack/api/v2/ip_pb";
 import { CopyIcon, FingerprintPattern, Globe, Pin } from "lucide-react";
 import { Badge } from "../ui/badge";
 import { IdentityCard } from "@/components/identity-card/identity-card";

@@ -1,4 +1,4 @@
-import { Network } from "@metal-stack/api/js/metalstack/api/v2/network_pb";
+import { Network } from "@metal-stack/api/metalstack/api/v2/network_pb";
 import { CopyIcon, FingerprintPattern } from "lucide-react";
 import { IdentityCard } from "@/components/identity-card/identity-card";
 import { Link } from "react-router";

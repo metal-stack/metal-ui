@@ -1,4 +1,4 @@
-import { ImageClassification } from "@metal-stack/api/js/metalstack/api/v2/image_pb";
+import { ImageClassification } from "@metal-stack/api/metalstack/api/v2/image_pb";
 import { Badge } from "../ui/badge";
 import { Check, CircleQuestionMark, Eye, Hourglass } from "lucide-react";
 

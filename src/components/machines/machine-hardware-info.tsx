@@ -4,7 +4,7 @@ import {
   MachineNic,
   MetalCPU,
   MetalGPU,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { ColumnDef } from "@tanstack/react-table";
 import { DataTable } from "../ui/data-table/data-table";
 import { formatBytesBigInt } from "@/lib/size-utilities";
@@ -78,7 +78,7 @@ const nicColumns: ColumnDef<MachineNic>[] = [
       return nics.neighbors
         .map(
           (n) =>
-            `${n.name || n.identifier || "?"} (${n.mac || "?"})`
+            `${n.hostname || "?"}: ${n.name || n.identifier || "?"}`
         )
         .join(", ");
     },

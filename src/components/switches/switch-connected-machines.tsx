@@ -1,7 +1,7 @@
-import { MachineConnection } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { MachineConnection } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { ColumnDef } from "@tanstack/react-table";
-import { SwitchPortStatus } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { SwitchPortStatus } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 
 function SwitchPortState(state?: SwitchPortStatus) {
   let stateString = "";

@@ -1,6 +1,6 @@
 import { ColumnDef } from "@tanstack/react-table";
 import { DataTable } from "../ui/data-table/data-table";
-import { Switch } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { Switch } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import SwitchOSBadge from "./switch-os-badge";
 import SwitchLastSync from "./switch-last-sync";
 import { Link } from "react-router";

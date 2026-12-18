@@ -1,7 +1,7 @@
 import {
   MachineAllocation,
   MachineAllocationType,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { timestampDate } from "@bufbuild/protobuf/wkt";
 import { Badge } from "@/components/ui/badge";
 import ImageInfo from "../images/image-info";
@@ -115,6 +115,29 @@ export default function MachineAllocationInfo({
                   )
                   .filter(Boolean)
               : "—",
+          fullWidth: true,
+        },
+
+        {
+          label: "Placement labels:",
+          value: (() => {
+            const placementLabels = data.placementLabels?.labels;
+            if (!placementLabels || Object.keys(placementLabels).length === 0) {
+              return "—";
+            }
+            return (
+              <div className="flex flex-wrap gap-1">
+                {Object.entries(placementLabels).map(([k, v]) => (
+                  <span
+                    key={k}
+                    className="text-xs bg-muted px-1.5 py-0.5 rounded"
+                  >
+                    {k}: {v}
+                  </span>
+                ))}
+              </div>
+            );
+          })(),
           fullWidth: true,
         },
 

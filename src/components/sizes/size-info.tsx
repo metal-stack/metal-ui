@@ -2,7 +2,7 @@ import {
   Size,
   SizeConstraint,
   SizeConstraintType,
-} from "@metal-stack/api/js/metalstack/api/v2/size_pb";
+} from "@metal-stack/api/metalstack/api/v2/size_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { ColumnDef } from "@tanstack/react-table";
 import { formatBytesBigInt } from "@/lib/size-utilities";

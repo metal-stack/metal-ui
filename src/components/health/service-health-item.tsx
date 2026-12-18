@@ -1,7 +1,7 @@
 import {
   Service,
   ServiceStatus,
-} from "@metal-stack/api/js/metalstack/api/v2/health_pb";
+} from "@metal-stack/api/metalstack/api/v2/health_pb";
 import { Badge } from "@/components/ui/badge";
 
 interface ServiceHealthItemProps {

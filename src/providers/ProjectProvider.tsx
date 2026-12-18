@@ -4,7 +4,7 @@ import { useQuery } from "@connectrpc/connect-query";
 import {
   Project,
   ProjectService,
-} from "@metal-stack/api/js/metalstack/api/v2/project_pb";
+} from "@metal-stack/api/metalstack/api/v2/project_pb";
 import { createContext, useContext, useEffect, useState } from "react";
 
 type ProjectContextValue = {

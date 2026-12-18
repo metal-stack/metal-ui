@@ -1,5 +1,5 @@
 import { ColumnDef } from "@tanstack/react-table";
-import { Size } from "@metal-stack/api/js/metalstack/api/v2/size_pb";
+import { Size } from "@metal-stack/api/metalstack/api/v2/size_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { Link } from "react-router";
 import SizeConstraintBadge from "./size-constraint-badge";

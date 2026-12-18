@@ -1,4 +1,4 @@
-import { SwitchSync } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { SwitchSync } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import { timestampDate, timestampNow } from "@bufbuild/protobuf/wkt";
 
 interface SwitchLastSyncProps {

@@ -1,9 +1,9 @@
 import { InfoGrid } from "@/components/info-grid/info-grid";
-import { MachineNetwork } from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+import { MachineNetwork } from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import {
   NATType,
   NetworkType,
-} from "@metal-stack/api/js/metalstack/api/v2/network_pb";
+} from "@metal-stack/api/metalstack/api/v2/network_pb";
 
 interface MachineNetworkInfoProps {
   data: MachineNetwork;

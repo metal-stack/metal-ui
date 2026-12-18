@@ -1,7 +1,7 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { PartitionService } from "@metal-stack/api/js/metalstack/api/v2/partition_pb";
+import { PartitionService } from "@metal-stack/api/metalstack/api/v2/partition_pb";
 import { useParams } from "react-router";
 import PartitionInfo from "@/components/partitions/partition-info";
 

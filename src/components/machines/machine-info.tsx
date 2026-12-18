@@ -1,4 +1,4 @@
-import { Machine } from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+import { Machine } from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { CopyIcon, FingerprintPattern, HardDrive, Server } from "lucide-react";
 import { IconMaximize } from "@tabler/icons-react";
 import CollapsibleSection from "@/components/collapsible-section/collapsible-section";

@@ -1,4 +1,4 @@
-import { Filesystem } from "@metal-stack/api/js/metalstack/api/v2/filesystem_pb";
+import { Filesystem } from "@metal-stack/api/metalstack/api/v2/filesystem_pb";
 import { ColumnDef } from "@tanstack/react-table";
 import { DataTable } from "../ui/data-table/data-table";
 

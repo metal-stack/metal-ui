@@ -3,7 +3,7 @@ import { useParams } from "react-router";
 import { useProject } from "@/providers/ProjectProvider";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { IPService } from "@metal-stack/api/js/metalstack/api/v2/ip_pb";
+import { IPService } from "@metal-stack/api/metalstack/api/v2/ip_pb";
 import IPInfo from "@/components/ips/ip-info";
 
 export default function IPDetailPage() {

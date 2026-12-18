@@ -2,7 +2,7 @@ import { ColumnDef } from "@tanstack/react-table";
 import {
   Machine,
   MachineLiveliness,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { Link, useLocation } from "react-router";
 

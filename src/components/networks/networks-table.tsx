@@ -1,5 +1,5 @@
 import { ColumnDef } from "@tanstack/react-table";
-import { Network } from "@metal-stack/api/js/metalstack/api/v2/network_pb";
+import { Network } from "@metal-stack/api/metalstack/api/v2/network_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { Link, useLocation } from "react-router";
 

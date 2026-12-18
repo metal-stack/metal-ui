@@ -3,7 +3,7 @@ import { useQuery } from "@connectrpc/connect-query";
 import {
   UserService,
   type User,
-} from "@metal-stack/api/js/metalstack/api/v2/user_pb";
+} from "@metal-stack/api/metalstack/api/v2/user_pb";
 import LoadingScreen from "@/components/ui/loading-screen/loading-screen";
 import AlertHint from "@/components/ui/alert/AlertHint";
 

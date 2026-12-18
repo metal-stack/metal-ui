@@ -1,6 +1,6 @@
 import { Badge } from "../ui/badge";
 import { Cpu, Cylinder, Gpu, MemoryStick } from "lucide-react";
-import { SizeConstraintType } from "@metal-stack/api/js/metalstack/api/v2/size_pb";
+import { SizeConstraintType } from "@metal-stack/api/metalstack/api/v2/size_pb";
 import { formatBytesBigInt } from "@/lib/size-utilities";
 
 interface Props {

@@ -14,7 +14,7 @@ import {
   PopoverContent,
 } from "@/components/ui/popover";
 import { useQuery } from "@connectrpc/connect-query";
-import { HealthService } from "@metal-stack/api/js/metalstack/api/v2/health_pb";
+import { HealthService } from "@metal-stack/api/metalstack/api/v2/health_pb";
 import ServiceHealthItem from "@/components/health/service-health-item";
 import { useLocation, useNavigate } from "react-router";
 

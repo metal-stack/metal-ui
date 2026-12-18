@@ -1,4 +1,4 @@
-import { Image } from "@metal-stack/api/js/metalstack/api/v2/image_pb";
+import { Image } from "@metal-stack/api/metalstack/api/v2/image_pb";
 import { toast } from "sonner";
 import { CopyIcon, FingerprintPattern } from "lucide-react";
 import ImageClassificationBadge from "./image-classification-badge";

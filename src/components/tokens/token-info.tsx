@@ -1,7 +1,7 @@
 import {
   Token,
   TokenType,
-} from "@metal-stack/api/js/metalstack/api/v2/token_pb";
+} from "@metal-stack/api/metalstack/api/v2/token_pb";
 import CodeBlock from "../code-block/code-block";
 import { Badge } from "../ui/badge";
 import { timestampDate } from "@bufbuild/protobuf/wkt";

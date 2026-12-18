@@ -1,4 +1,4 @@
-import { ImageFeature } from "@metal-stack/api/js/metalstack/api/v2/image_pb";
+import { ImageFeature } from "@metal-stack/api/metalstack/api/v2/image_pb";
 import { Badge } from "../ui/badge";
 import { CircleQuestionMark, Server, Shield } from "lucide-react";
 

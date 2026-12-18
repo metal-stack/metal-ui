@@ -1,4 +1,4 @@
-import { Partition } from "@metal-stack/api/js/metalstack/api/v2/partition_pb";
+import { Partition } from "@metal-stack/api/metalstack/api/v2/partition_pb";
 import { IdentityCard } from "../identity-card/identity-card";
 import CollapsibleSection from "@/components/collapsible-section/collapsible-section";
 import { CopyIcon, FingerprintPattern } from "lucide-react";

@@ -1,5 +1,5 @@
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { Tenant } from "@metal-stack/api/js/metalstack/api/v2/tenant_pb";
+import { Tenant } from "@metal-stack/api/metalstack/api/v2/tenant_pb";
 import { createContext, useContext, useEffect, useState } from "react";
 import { useUser } from "./UserProvider";
 

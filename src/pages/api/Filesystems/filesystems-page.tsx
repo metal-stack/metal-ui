@@ -1,6 +1,6 @@
 import NoElementFound from "@/components/ui/no-element-found/no-element-found";
 import { useQuery } from "@connectrpc/connect-query";
-import { FilesystemService } from "@metal-stack/api/js/metalstack/api/v2/filesystem_pb";
+import { FilesystemService } from "@metal-stack/api/metalstack/api/v2/filesystem_pb";
 import LoadingScreen from "@/components/ui/loading-screen/loading-screen";
 import AlertHint from "@/components/ui/alert/AlertHint";
 import { FilesystemsTable } from "@/components/filesystem/filesystems-table";

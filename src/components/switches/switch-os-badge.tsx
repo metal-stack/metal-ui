@@ -1,7 +1,7 @@
 import {
   SwitchOS,
   SwitchOSVendor,
-} from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+} from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import { Badge } from "../ui/badge";
 import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip";
 

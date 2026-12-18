@@ -1,7 +1,7 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { ImageService } from "@metal-stack/api/js/metalstack/api/v2/image_pb";
+import { ImageService } from "@metal-stack/api/metalstack/api/v2/image_pb";
 import ImageInfo from "../../../components/images/image-info";
 import { useParams } from "react-router";
 

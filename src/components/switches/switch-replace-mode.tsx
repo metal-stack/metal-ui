@@ -1,4 +1,4 @@
-import { SwitchReplaceMode } from "@metal-stack/api/js/metalstack/api/v2/switch_pb";
+import { SwitchReplaceMode } from "@metal-stack/api/metalstack/api/v2/switch_pb";
 import { Badge } from "../ui/badge";
 
 interface SwitchReplaceModeProps {

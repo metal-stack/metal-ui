@@ -1,4 +1,4 @@
-import { Tenant } from "@metal-stack/api/js/metalstack/api/v2/tenant_pb";
+import { Tenant } from "@metal-stack/api/metalstack/api/v2/tenant_pb";
 import { CopyIcon, FingerprintPattern } from "lucide-react";
 import { IdentityCard } from "@/components/identity-card/identity-card";
 import { toast } from "sonner";

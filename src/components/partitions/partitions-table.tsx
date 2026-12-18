@@ -1,5 +1,5 @@
 import { ColumnDef } from "@tanstack/react-table";
-import { Partition } from "@metal-stack/api/js/metalstack/api/v2/partition_pb";
+import { Partition } from "@metal-stack/api/metalstack/api/v2/partition_pb";
 import { DataTable } from "../ui/data-table/data-table";
 import { Link } from "react-router";
 

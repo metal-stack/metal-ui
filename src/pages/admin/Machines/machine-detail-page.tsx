@@ -1,6 +1,6 @@
 import { useQuery } from "@connectrpc/connect-query";
 import { useParams } from "react-router";
-import { MachineService } from "@metal-stack/api/js/metalstack/admin/v2/machine_pb";
+import { MachineService } from "@metal-stack/api/metalstack/admin/v2/machine_pb";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
 import MachineInfo from "@/components/machines/machine-info";

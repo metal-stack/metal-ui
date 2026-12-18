@@ -2,7 +2,7 @@ import { InfoGrid } from "@/components/info-grid/info-grid";
 import {
   FirewallEgressRule,
   IPProtocol,
-} from "@metal-stack/api/js/metalstack/api/v2/machine_pb";
+} from "@metal-stack/api/metalstack/api/v2/machine_pb";
 
 interface EgressRulesInfoProps {
   data: FirewallEgressRule;

@@ -1,17 +1,17 @@
 import AlertHint from "@/components/ui/alert/AlertHint";
 import { createContext, useContext, useMemo } from "react";
 import { useQuery } from "@connectrpc/connect-query";
-import { MethodService } from "@metal-stack/api/js/metalstack/api/v2/method_pb";
+import { MethodService } from "@metal-stack/api/metalstack/api/v2/method_pb";
 import LoadingScreen from "@/components/ui/loading-screen/loading-screen";
 import { useAuthenticatedAuth } from "./AuthProvider";
 import { buildPermissionChecker } from "@/lib/permissions-checker";
-import { MethodPermission } from "@metal-stack/api/js/metalstack/api/v2/token_pb";
+import { MethodPermission } from "@metal-stack/api/metalstack/api/v2/token_pb";
 import {
   AdminRole,
   InfraRole,
   ProjectRole,
   TenantRole,
-} from "@metal-stack/api/js/metalstack/api/v2/common_pb";
+} from "@metal-stack/api/metalstack/api/v2/common_pb";
 
 interface TokenScope {
   permissions: MethodPermission[];

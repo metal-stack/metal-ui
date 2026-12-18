@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
-import { Meta } from "@metal-stack/api/js/metalstack/api/v2/common_pb";
+import { Meta } from "@metal-stack/api/metalstack/api/v2/common_pb";
 import { Badge } from "../ui/badge";
 import { formatDate } from "@/lib/date-formatting";
 import { timestampDate } from "@bufbuild/protobuf/wkt";

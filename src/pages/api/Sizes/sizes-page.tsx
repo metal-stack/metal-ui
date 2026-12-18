@@ -1,5 +1,5 @@
 import { useQuery } from "@connectrpc/connect-query";
-import { SizeService } from "@metal-stack/api/js/metalstack/api/v2/size_pb";
+import { SizeService } from "@metal-stack/api/metalstack/api/v2/size_pb";
 import LoadingScreen from "@/components/ui/loading-screen/loading-screen";
 import AlertHint from "@/components/ui/alert/AlertHint";
 import NoElementFound from "@/components/ui/no-element-found/no-element-found";

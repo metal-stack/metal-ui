@@ -2,7 +2,7 @@ import { useQuery } from "@connectrpc/connect-query";
 import { useParams } from "react-router";
 import { Skeleton } from "@/components/ui/skeleton";
 import AlertHint from "@/components/ui/alert/AlertHint";
-import { NetworkService } from "@metal-stack/api/js/metalstack/admin/v2/network_pb";
+import { NetworkService } from "@metal-stack/api/metalstack/admin/v2/network_pb";
 import NetworkInfo from "@/components/networks/network-info";
 
 export default function AdminNetworkDetailPage() {

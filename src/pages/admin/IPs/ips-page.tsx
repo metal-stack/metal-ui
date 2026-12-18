@@ -1,6 +1,6 @@
 import NoElementFound from "@/components/ui/no-element-found/no-element-found";
 import { useQuery } from "@connectrpc/connect-query";
-import { IPService } from "@metal-stack/api/js/metalstack/admin/v2/ip_pb";
+import { IPService } from "@metal-stack/api/metalstack/admin/v2/ip_pb";
 import LoadingScreen from "@/components/ui/loading-screen/loading-screen";
 import AlertHint from "@/components/ui/alert/AlertHint";
 import { IpsTable } from "@/components/ips/ips-table";
